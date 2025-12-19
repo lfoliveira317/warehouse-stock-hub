@@ -1,0 +1,94 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Mobile-first responsive adjustments */
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+/* Improve card spacing on mobile */
+@media (max-width: 576px) {
+  .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  
+  .card {
+    margin-bottom: 1rem;
+  }
+}
+
+/* Smooth transitions */
+.btn {
+  transition: all 0.2s ease-in-out;
+}
+
+.card {
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Sticky navigation spacing */
+body {
+  padding-top: 0;
+}
+
+/* Improve form controls on mobile */
+@media (max-width: 768px) {
+  .form-control,
+  .form-select,
+  .btn {
+    font-size: 16px; /* Prevents zoom on iOS */
+  }
+}
+
+/* Table responsiveness */
+.table-responsive {
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Badge spacing */
+.badge {
+  font-weight: 500;
+}
+
+/* Accordion improvements */
+.accordion-button:not(.collapsed) {
+  background-color: #e7f1ff;
+  color: #0d6efd;
+}
+
+.accordion-button:focus {
+  box-shadow: none;
+  border-color: rgba(0, 0, 0, 0.125);
+}
+
+/* Loading states */
+.btn:disabled {
+  cursor: not-allowed;
+}
+
+/* Image loading */
+img {
+  max-width: 100%;
+  height: auto;
+}

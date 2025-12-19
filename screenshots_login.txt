@@ -1,0 +1,1 @@
+Login page successfully loaded! The application is working correctly.
